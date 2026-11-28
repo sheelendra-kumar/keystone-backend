@@ -1,0 +1,4 @@
+ALTER TABLE user_auth
+ADD COLUMN reset_token VARCHAR(255);
+ALTER TABLE user_auth
+ADD COLUMN reset_token_expire TIMESTAMP WITH TIME ZONE;
